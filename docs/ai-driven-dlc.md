@@ -1,0 +1,14 @@
+# AI-Driven DLC
+
+AI-driven DLC means using AI assistants across the full development life cycle:
+
+1. Discovery
+2. Planning
+3. Architecture
+4. Implementation
+5. Testing
+6. Review
+7. Deployment
+8. Retrospective
+
+The repository maps those stages into reusable prompts, skills, playbooks, and presets.

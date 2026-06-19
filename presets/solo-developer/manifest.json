@@ -1,0 +1,22 @@
+{
+  "id": "preset.solo-developer",
+  "title": "Solo Developer",
+  "version": "0.1.0",
+  "description": "A compact preset for individual AI-driven development.",
+  "prompts": [],
+  "skills": [
+    "architecture",
+    "debug",
+    "test",
+    "review"
+  ],
+  "playbooks": [
+    "playbook.feature-development",
+    "playbook.bug-fix",
+    "playbook.code-review"
+  ],
+  "adapters": [
+    "generic",
+    "codex"
+  ]
+}

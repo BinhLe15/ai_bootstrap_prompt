@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "playbook.feature-development",
+      "title": "Feature Development",
+      "version": "0.1.0",
+      "path": "playbooks/feature-development.md",
+      "tags": ["feature", "planning", "implementation", "testing"]
+    },
+    {
+      "id": "playbook.bug-fix",
+      "title": "Bug Fix",
+      "version": "0.1.0",
+      "path": "playbooks/bug-fix.md",
+      "tags": ["debug", "test", "review"]
+    },
+    {
+      "id": "playbook.refactor",
+      "title": "Refactor",
+      "version": "0.1.0",
+      "path": "playbooks/refactor.md",
+      "tags": ["refactor", "tests", "review"]
+    },
+    {
+      "id": "playbook.production-incident",
+      "title": "Production Incident",
+      "version": "0.1.0",
+      "path": "playbooks/production-incident.md",
+      "tags": ["incident", "debug", "deploy"]
+    },
+    {
+      "id": "playbook.mvp-build",
+      "title": "MVP Build",
+      "version": "0.1.0",
+      "path": "playbooks/mvp-build.md",
+      "tags": ["mvp", "planning", "implementation"]
+    },
+    {
+      "id": "playbook.code-review",
+      "title": "Code Review",
+      "version": "0.1.0",
+      "path": "playbooks/code-review.md",
+      "tags": ["review", "testing", "quality"]
+    }
+  ]
+}

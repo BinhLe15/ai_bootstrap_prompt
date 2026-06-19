@@ -1,0 +1,28 @@
+{
+  "id": "preset.enterprise",
+  "title": "Enterprise",
+  "version": "0.1.0",
+  "description": "A preset for larger teams with stronger governance needs.",
+  "prompts": [],
+  "skills": [
+    "architecture",
+    "debug",
+    "test",
+    "review",
+    "deploy",
+    "product-planning"
+  ],
+  "playbooks": [
+    "playbook.feature-development",
+    "playbook.bug-fix",
+    "playbook.refactor",
+    "playbook.production-incident",
+    "playbook.code-review"
+  ],
+  "adapters": [
+    "generic",
+    "codex",
+    "cursor",
+    "claude-code"
+  ]
+}

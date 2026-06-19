@@ -1,0 +1,33 @@
+{
+  "$schema": "../schemas/preset.schema.json",
+  "items": [
+    {
+      "id": "preset.solo-developer",
+      "title": "Solo Developer",
+      "version": "0.1.0",
+      "path": "presets/solo-developer/manifest.json",
+      "tags": ["solo", "personal"]
+    },
+    {
+      "id": "preset.startup-team",
+      "title": "Startup Team",
+      "version": "0.1.0",
+      "path": "presets/startup-team/manifest.json",
+      "tags": ["team", "startup"]
+    },
+    {
+      "id": "preset.product-engineering",
+      "title": "Product Engineering",
+      "version": "0.1.0",
+      "path": "presets/product-engineering/manifest.json",
+      "tags": ["product", "engineering"]
+    },
+    {
+      "id": "preset.enterprise",
+      "title": "Enterprise",
+      "version": "0.1.0",
+      "path": "presets/enterprise/manifest.json",
+      "tags": ["enterprise", "governance"]
+    }
+  ]
+}

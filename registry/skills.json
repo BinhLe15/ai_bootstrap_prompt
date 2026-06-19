@@ -1,0 +1,47 @@
+{
+  "$schema": "../schemas/skill.schema.json",
+  "items": [
+    {
+      "id": "architecture",
+      "title": "Architecture",
+      "version": "0.1.0",
+      "path": "skills/architecture/SKILL.md",
+      "tags": ["architecture", "planning", "trade-offs"]
+    },
+    {
+      "id": "debug",
+      "title": "Debug",
+      "version": "0.1.0",
+      "path": "skills/debug/SKILL.md",
+      "tags": ["debug", "investigation", "regression"]
+    },
+    {
+      "id": "test",
+      "title": "Test",
+      "version": "0.1.0",
+      "path": "skills/test/SKILL.md",
+      "tags": ["testing", "verification"]
+    },
+    {
+      "id": "review",
+      "title": "Review",
+      "version": "0.1.0",
+      "path": "skills/review/SKILL.md",
+      "tags": ["review", "quality"]
+    },
+    {
+      "id": "deploy",
+      "title": "Deploy",
+      "version": "0.1.0",
+      "path": "skills/deploy/SKILL.md",
+      "tags": ["deployment", "release"]
+    },
+    {
+      "id": "product-planning",
+      "title": "Product Planning",
+      "version": "0.1.0",
+      "path": "skills/product-planning/SKILL.md",
+      "tags": ["product", "planning"]
+    }
+  ]
+}
