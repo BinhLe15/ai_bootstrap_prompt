@@ -1,8 +1,10 @@
 # Quick Start
 
-1. Choose a preset in `presets/`.
-2. Read the setup guide for your AI tool in `docs/guides/`.
-3. Copy or adapt files from the matching adapter in `adapters/`.
-4. Use a playbook from `playbooks/` to run a real workflow.
+1. Copy or reference `prompts/core/system/ai-project-bootstrap-v5.md`.
+2. Choose active profiles in `profiles/`.
+3. Ask your AI agent to initialize the project.
+4. For a new project, answer discovery questions before governance files are generated.
+5. For an existing project, require a discovery report and approve it before governance files are generated.
+6. Continue development with project governance documents, active profiles, and playbooks.
 
-For a minimal start, use `presets/solo-developer/` and `adapters/generic/system-prompt.md`.
+For a minimal start, use `presets/solo-developer/`, `profiles/backend-nestjs.md` or another matching profile, and `adapters/generic/system-prompt.md`.

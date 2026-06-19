@@ -3,8 +3,11 @@
   "title": "Enterprise",
   "version": "0.1.0",
   "description": "A preset for larger teams with stronger governance needs.",
-  "prompts": [],
+  "prompts": [
+    "core.system.ai-project-bootstrap-v5"
+  ],
   "skills": [
+    "project-bootstrap",
     "architecture",
     "debug",
     "test",
@@ -13,12 +16,14 @@
     "product-planning"
   ],
   "playbooks": [
+    "playbook.project-bootstrap",
     "playbook.feature-development",
     "playbook.bug-fix",
     "playbook.refactor",
     "playbook.production-incident",
     "playbook.code-review"
   ],
+  "profiles": [],
   "adapters": [
     "generic",
     "codex",

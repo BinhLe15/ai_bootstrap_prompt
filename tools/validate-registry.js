@@ -6,6 +6,7 @@ const path = require("path");
 const registries = [
   "registry/prompts.json",
   "registry/skills.json",
+  "registry/profiles.json",
   "registry/playbooks.json",
   "registry/presets.json"
 ];

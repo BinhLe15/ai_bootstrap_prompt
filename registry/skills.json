@@ -42,6 +42,13 @@
       "version": "0.1.0",
       "path": "skills/product-planning/SKILL.md",
       "tags": ["product", "planning"]
+    },
+    {
+      "id": "project-bootstrap",
+      "title": "Project Bootstrap",
+      "version": "0.1.0",
+      "path": "skills/project-bootstrap/SKILL.md",
+      "tags": ["bootstrap", "onboarding", "governance", "ai-dlc"]
     }
   ]
 }

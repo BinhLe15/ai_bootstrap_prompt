@@ -1,4 +1,12 @@
 {
   "$schema": "../schemas/prompt.schema.json",
-  "items": []
+  "items": [
+    {
+      "id": "core.system.ai-project-bootstrap-v5",
+      "title": "AI Project Bootstrap Prompt V5",
+      "version": "5.0.0",
+      "path": "prompts/core/system/ai-project-bootstrap-v5.md",
+      "tags": ["bootstrap", "ai-dlc", "governance", "onboarding"]
+    }
+  ]
 }

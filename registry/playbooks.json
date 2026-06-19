@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "id": "playbook.project-bootstrap",
+      "title": "Project Bootstrap",
+      "version": "0.1.0",
+      "path": "playbooks/project-bootstrap.md",
+      "tags": ["bootstrap", "onboarding", "governance", "ai-dlc"]
+    },
+    {
       "id": "playbook.feature-development",
       "title": "Feature Development",
       "version": "0.1.0",

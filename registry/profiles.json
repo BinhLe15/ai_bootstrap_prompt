@@ -1,0 +1,33 @@
+{
+  "$schema": "../schemas/profile.schema.json",
+  "items": [
+    {
+      "id": "backend-nestjs",
+      "title": "Backend NestJS",
+      "version": "0.1.0",
+      "path": "profiles/backend-nestjs.md",
+      "tags": ["backend", "nestjs", "typescript", "nodejs"]
+    },
+    {
+      "id": "backend-fastapi",
+      "title": "Backend FastAPI",
+      "version": "0.1.0",
+      "path": "profiles/backend-fastapi.md",
+      "tags": ["backend", "fastapi", "python"]
+    },
+    {
+      "id": "frontend-nextjs",
+      "title": "Frontend Next.js",
+      "version": "0.1.0",
+      "path": "profiles/frontend-nextjs.md",
+      "tags": ["frontend", "nextjs", "react", "typescript"]
+    },
+    {
+      "id": "devops-aws",
+      "title": "DevOps AWS",
+      "version": "0.1.0",
+      "path": "profiles/devops-aws.md",
+      "tags": ["devops", "aws", "deployment", "infrastructure"]
+    }
+  ]
+}
